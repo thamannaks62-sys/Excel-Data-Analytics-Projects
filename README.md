@@ -34,3 +34,18 @@ An interactive Sales Analysis Dashboard to analyze business performance.
 ---
 
 ## 🛠️ Tools Used
+- Microsoft Excel
+- Pivot Tables & Pivot Charts
+- Formulas & Functions (SUM, AVERAGE, IF, VLOOKUP)
+- Conditional Formatting
+- Slicers & Filters
+
+## 🎯 What I Learned
+- How to clean and organize data in Excel
+- How to create dashboards from raw data
+- How to find insights from sales and payroll data
+
+## 👩‍💻 About Me
+BCA Honours Student | Aspiring Data Analyst
+Beginner in Data Analytics & Cybersecurity
+Learning Python, Excel, SQL & ML
